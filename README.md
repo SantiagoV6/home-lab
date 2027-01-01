@@ -8,6 +8,11 @@ Built to learn by operating, not by reading. Every service here solves a real pr
 
 ## Architecture
 
+![Santiago Cloud Home Lab architecture](images/architecture.svg)
+
+<details>
+<summary>Editable diagram source (Mermaid)</summary>
+
 ```mermaid
 flowchart TB
     subgraph Host["MacBook — Docker Desktop"]
@@ -49,6 +54,8 @@ flowchart TB
     KUMA -.->|health checks| DNS
     BACKUP -.->|snapshots| Host
 ```
+
+</details>
 
 **Design principles**
 
