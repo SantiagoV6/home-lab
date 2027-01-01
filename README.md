@@ -127,7 +127,7 @@ flowchart TB
 - [ ] Enroll Wazuh agents for host-level monitoring
 - [ ] Migrate the lab to a dedicated Mac mini with UPS
 - [ ] pfSense firewall/router as a VM (two network interfaces) for real segmentation
-- [ ] OT simulation segment: Modbus simulator + passive monitoring
+- [ ] OT simulation segment (Purdue model): isolated OT network zone with a simulated PLC speaking Modbus TCP, a jump-host/DMZ boundary, firewall rules between IT and OT zones, and passive monitoring (Zeek/Suricata + Wazuh) watching industrial protocol traffic — mirroring how plant networks are segmented and defended under NERC CIP
 - [ ] Remote access over a private overlay network (no public exposure)
 
 ## Tradeoffs & Honest Notes
