@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1560" viewBox="0 0 2400 1560" font-family="ui-monospace, 'DejaVu Sans Mono', Menlo, Consolas, monospace">
+<rect width="2400" height="1560" fill="#040805"/>
+<rect x="50" y="50" width="2300" height="1460" fill="#040805" stroke="#1c542c" stroke-width="3"/>
+<rect x="50" y="50" width="2300" height="80" fill="#08140b" stroke="#1c542c" stroke-width="3"/>
+<circle cx="105" cy="90" r="17" fill="#ff5f56"/>
+<circle cx="167" cy="90" r="17" fill="#ffbd2e"/>
+<circle cx="229" cy="90" r="17" fill="#27c93f"/>
+<text x="1200.0" y="103" font-size="36" fill="#5ca870" text-anchor="middle" font-weight="normal">santiago@homelab: ~/architecture — bash</text>
+<text x="120" y="218" font-size="40" fill="#ffb000" text-anchor="start" font-weight="bold">santiago@homelab:~$ </text>
+<text x="601.5999999999999" y="218" font-size="40" fill="#b4ffc8" text-anchor="start" font-weight="normal">./show-architecture.sh</text>
+<text x="120" y="328" font-size="92" fill="#33ff66" text-anchor="start" font-weight="bold">SANTIAGO CLOUD HOME LAB</text>
+<text x="122" y="388" font-size="36" fill="#5ca870" text-anchor="start" font-weight="normal"># self-hosted infrastructure · docker desktop on macbook · est. 2026</text>
+<text x="122" y="445" font-size="34" fill="#33ff66" text-anchor="start" font-weight="normal">[ OK ] 13 containers running   [ OK ] backups verified   [ OK ] nothing exposed</text>
+<rect x="120" y="490" width="1040" height="158" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="120" y="490" width="8" height="158" fill="#33ff66"/>
+<text x="644.0" y="555.0" font-size="40" fill="#b4ffc8" text-anchor="middle" font-weight="bold">PI-HOLE</text>
+<text x="644.0" y="593.0" font-size="28" fill="#5ca870" text-anchor="middle" font-weight="normal">dns filtering · 127.0.0.1</text>
+<text x="644.0" y="632" font-size="27" fill="#ffb000" text-anchor="middle" font-weight="normal">:8080</text>
+<rect x="1240" y="490" width="1040" height="158" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="1240" y="490" width="8" height="158" fill="#33ff66"/>
+<text x="1764.0" y="555.0" font-size="40" fill="#b4ffc8" text-anchor="middle" font-weight="bold">NGINX HOMEPAGE</text>
+<text x="1764.0" y="593.0" font-size="28" fill="#5ca870" text-anchor="middle" font-weight="normal">lab front door · one dashboard</text>
+<text x="1764.0" y="632" font-size="27" fill="#ffb000" text-anchor="middle" font-weight="normal">:8081</text>
+<rect x="120" y="688" width="693" height="322" fill="#060e08" stroke="#1c542c" stroke-width="2"/>
+<text x="154" y="740" font-size="33" fill="#33ff66" text-anchor="start" font-weight="bold">[ SECURITY &amp; IDENTITY ]</text>
+<rect x="154.0" y="768" width="185.66666666666666" height="208" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="154.0" y="768" width="8" height="208" fill="#33ff66"/>
+<text x="250.83333333333331" y="858.0" font-size="40" fill="#b4ffc8" text-anchor="middle" font-weight="bold">WAZUH</text>
+<text x="250.83333333333331" y="896.0" font-size="28" fill="#5ca870" text-anchor="middle" font-weight="normal">siem</text>
+<text x="250.83333333333331" y="960" font-size="27" fill="#ffb000" text-anchor="middle" font-weight="normal">:443</text>
+<rect x="373.66666666666663" y="768" width="185.66666666666666" height="208" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="373.66666666666663" y="768" width="8" height="208" fill="#33ff66"/>
+<text x="470.49999999999994" y="858.0" font-size="30" fill="#b4ffc8" text-anchor="middle" font-weight="bold">KEYCLOAK</text>
+<text x="470.49999999999994" y="896.0" font-size="20" fill="#5ca870" text-anchor="middle" font-weight="normal">identity/sso</text>
+<text x="470.49999999999994" y="960" font-size="27" fill="#ffb000" text-anchor="middle" font-weight="normal">:8083</text>
+<rect x="593.3333333333333" y="768" width="185.66666666666666" height="208" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="593.3333333333333" y="768" width="8" height="208" fill="#33ff66"/>
+<text x="690.1666666666666" y="858.0" font-size="20" fill="#b4ffc8" text-anchor="middle" font-weight="bold">VAULTWARDEN</text>
+<text x="690.1666666666666" y="896.0" font-size="26" fill="#5ca870" text-anchor="middle" font-weight="normal">passwords</text>
+<text x="690.1666666666666" y="960" font-size="27" fill="#ffb000" text-anchor="middle" font-weight="normal">:8082</text>
+<rect x="853" y="688" width="693" height="322" fill="#060e08" stroke="#1c542c" stroke-width="2"/>
+<text x="887" y="740" font-size="33" fill="#33ff66" text-anchor="start" font-weight="bold">[ MONITORING &amp; OPS ]</text>
+<rect x="887.0" y="768" width="185.66666666666666" height="208" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="887.0" y="768" width="8" height="208" fill="#33ff66"/>
+<text x="983.8333333333334" y="858.0" font-size="34" fill="#b4ffc8" text-anchor="middle" font-weight="bold">GRAFANA</text>
+<text x="983.8333333333334" y="896.0" font-size="20" fill="#5ca870" text-anchor="middle" font-weight="normal">+prometheus</text>
+<text x="983.8333333333334" y="960" font-size="27" fill="#ffb000" text-anchor="middle" font-weight="normal">:3003</text>
+<rect x="1106.6666666666667" y="768" width="185.66666666666666" height="208" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="1106.6666666666667" y="768" width="8" height="208" fill="#33ff66"/>
+<text x="1203.5" y="858.0" font-size="20" fill="#b4ffc8" text-anchor="middle" font-weight="bold">UPTIME KUMA</text>
+<text x="1203.5" y="896.0" font-size="20" fill="#5ca870" text-anchor="middle" font-weight="normal">availability</text>
+<text x="1203.5" y="960" font-size="27" fill="#ffb000" text-anchor="middle" font-weight="normal">:3001</text>
+<rect x="1326.3333333333333" y="768" width="185.66666666666666" height="208" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="1326.3333333333333" y="768" width="8" height="208" fill="#33ff66"/>
+<text x="1423.1666666666665" y="858.0" font-size="26" fill="#b4ffc8" text-anchor="middle" font-weight="bold">PORTAINER</text>
+<text x="1423.1666666666665" y="896.0" font-size="24" fill="#5ca870" text-anchor="middle" font-weight="normal">containers</text>
+<text x="1423.1666666666665" y="960" font-size="27" fill="#ffb000" text-anchor="middle" font-weight="normal">:9443</text>
+<rect x="1587" y="688" width="693" height="322" fill="#060e08" stroke="#1c542c" stroke-width="2"/>
+<text x="1621" y="740" font-size="33" fill="#33ff66" text-anchor="start" font-weight="bold">[ APPLICATIONS ]</text>
+<rect x="1621.0" y="768" width="185.66666666666666" height="208" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="1621.0" y="768" width="8" height="208" fill="#33ff66"/>
+<text x="1717.8333333333333" y="858.0" font-size="40" fill="#b4ffc8" text-anchor="middle" font-weight="bold">GITEA</text>
+<text x="1717.8333333333333" y="896.0" font-size="16" fill="#5ca870" text-anchor="middle" font-weight="normal">source control</text>
+<text x="1717.8333333333333" y="960" font-size="27" fill="#ffb000" text-anchor="middle" font-weight="normal">:3002</text>
+<rect x="1840.6666666666667" y="768" width="185.66666666666666" height="208" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="1840.6666666666667" y="768" width="8" height="208" fill="#33ff66"/>
+<text x="1937.5" y="858.0" font-size="30" fill="#b4ffc8" text-anchor="middle" font-weight="bold">JELLYFIN</text>
+<text x="1937.5" y="896.0" font-size="20" fill="#5ca870" text-anchor="middle" font-weight="normal">media server</text>
+<text x="1937.5" y="960" font-size="27" fill="#ffb000" text-anchor="middle" font-weight="normal">:8096</text>
+<rect x="2060.3333333333335" y="768" width="185.66666666666666" height="208" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="2060.3333333333335" y="768" width="8" height="208" fill="#33ff66"/>
+<text x="2157.166666666667" y="858.0" font-size="26" fill="#b4ffc8" text-anchor="middle" font-weight="bold">NEXTCLOUD</text>
+<text x="2157.166666666667" y="896.0" font-size="16" fill="#5ca870" text-anchor="middle" font-weight="normal">files+calendar</text>
+<text x="2157.166666666667" y="960" font-size="27" fill="#ffb000" text-anchor="middle" font-weight="normal">:8084</text>
+<rect x="120" y="1050" width="1440" height="292" fill="#060e08" stroke="#1c542c" stroke-width="2"/>
+<text x="154" y="1102" font-size="33" fill="#33ff66" text-anchor="start" font-weight="bold">[ KUBERNETES · k3d 'SANTIAGO' ]</text>
+<rect x="154.0" y="1130" width="317.5" height="178" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="154.0" y="1130" width="8" height="178" fill="#33ff66"/>
+<text x="316.75" y="1205.0" font-size="40" fill="#b4ffc8" text-anchor="middle" font-weight="bold">SERVER</text>
+<text x="316.75" y="1253.0" font-size="28" fill="#5ca870" text-anchor="middle" font-weight="normal">control plane</text>
+<rect x="505.5" y="1130" width="317.5" height="178" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="505.5" y="1130" width="8" height="178" fill="#33ff66"/>
+<text x="668.25" y="1205.0" font-size="40" fill="#b4ffc8" text-anchor="middle" font-weight="bold">AGENT x2</text>
+<text x="668.25" y="1253.0" font-size="28" fill="#5ca870" text-anchor="middle" font-weight="normal">workers</text>
+<rect x="857.0" y="1130" width="317.5" height="178" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="857.0" y="1130" width="8" height="178" fill="#33ff66"/>
+<text x="1019.75" y="1205.0" font-size="40" fill="#b4ffc8" text-anchor="middle" font-weight="bold">HEADLAMP</text>
+<text x="1019.75" y="1243.0" font-size="28" fill="#5ca870" text-anchor="middle" font-weight="normal">k8s dashboard</text>
+<text x="1019.75" y="1292" font-size="27" fill="#ffb000" text-anchor="middle" font-weight="normal">:8085</text>
+<rect x="1208.5" y="1130" width="317.5" height="178" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="1208.5" y="1130" width="8" height="178" fill="#33ff66"/>
+<text x="1371.25" y="1205.0" font-size="40" fill="#b4ffc8" text-anchor="middle" font-weight="bold">TERRAFORM</text>
+<text x="1371.25" y="1253.0" font-size="28" fill="#5ca870" text-anchor="middle" font-weight="normal">infra as code</text>
+<rect x="1600" y="1050" width="680" height="292" fill="#060e08" stroke="#1c542c" stroke-width="2"/>
+<text x="1634" y="1102" font-size="33" fill="#33ff66" text-anchor="start" font-weight="bold">[ BACKUPS ]</text>
+<rect x="1634" y="1130" width="612" height="178" fill="#040a06" stroke="#1c542c" stroke-width="2"/>
+<rect x="1634" y="1130" width="8" height="178" fill="#33ff66"/>
+<text x="1944.0" y="1205.0" font-size="40" fill="#b4ffc8" text-anchor="middle" font-weight="bold">RESTIC</text>
+<text x="1944.0" y="1253.0" font-size="28" fill="#5ca870" text-anchor="middle" font-weight="normal">encrypted · restore verified</text>
+<text x="120" y="1438" font-size="38" fill="#ffb000" text-anchor="start" font-weight="bold">santiago@homelab:~$ </text>
+<text x="577.52" y="1438" font-size="38" fill="#b4ffc8" text-anchor="start" font-weight="normal">whoami  # santiagocloud.com · github.com/SantiagoV6</text>
+<rect x="1762.196" y="1402" width="26" height="46" fill="#33ff66"/>
+</svg>
